@@ -1,5 +1,7 @@
 # BondFusion-TCN
 
+[![Author Homepage](https://img.shields.io/badge/Author%20Homepage-yonganzhang.github.io-1D1D1F?style=flat-square&logo=homepage&logoColor=white)](https://yonganzhang.github.io/)
+
 Open data and research code for point-wise cased-hole cement-bond quality
 classification into **Poor**, **Moderate**, and **Good** using conventional
 wireline logging curves (`GR`, `CBL`, `CCL`) and variable-density log (`VDL`)
